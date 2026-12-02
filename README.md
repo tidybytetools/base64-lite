@@ -13,6 +13,9 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![MCP server](https://img.shields.io/badge/MCP-stdio-purple.svg)](#use-it-from-claude-desktop-or-cursor-mcp)
 [![Tests](https://github.com/tidybytetools/base64-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/base64-lite/actions/workflows/tests.yml)
+[![PyPI](https://img.shields.io/pypi/v/base64-lite)](https://pypi.org/project/base64-lite/)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/tidybytetools/base64-lite/badge)](https://scorecard.dev/viewer/?uri=github.com/tidybytetools/base64-lite)
+[![Glama](https://glama.ai/mcp/servers/tidybytetools/base64-lite/badges/score.svg)](https://glama.ai/mcp/servers/tidybytetools/base64-lite)
 
 Free tool that encodes or decodes Base64 for text and local files. Optional URL-safe alphabet and data-URI output.
 
