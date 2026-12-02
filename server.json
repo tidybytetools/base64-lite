@@ -2,19 +2,28 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.tidybytetools/base64-lite",
   "title": "base64-lite",
-  "description": "Encode or decode Base64 for text and files. URL-safe and data-URI options. CLI and MCP server.",
+  "description": "Free Base64 encode and decode for text and files, on your computer. Hosted version on Apify.",
   "repository": {
     "url": "https://github.com/tidybytetools/base64-lite",
     "source": "github"
   },
-  "websiteUrl": "https://github.com/tidybytetools/base64-lite",
-  "version": "1.0.1",
+  "websiteUrl": "https://tidybytetools.github.io/tools/base64-lite/",
+  "version": "1.0.2",
+  "icons": [
+    {
+      "src": "https://tidybytetools.github.io/assets/img/mark-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "packages": [
     {
       "registryType": "pypi",
       "registryBaseUrl": "https://pypi.org",
       "identifier": "base64-lite",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"
@@ -27,5 +36,24 @@
         }
       ]
     }
-  ]
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "publisher": "Tidy Byte Tools",
+      "pricing": "free",
+      "paidVersions": [
+        {
+          "platform": "Apify",
+          "name": "Base64 Encoder & Decoder (pay per use)",
+          "url": "https://apify.com/tidybytetools/base64-encode-decode?ref=mcp-registry"
+        },
+        {
+          "platform": "API.market",
+          "name": "Tidy Byte Tools API (base64 endpoint)",
+          "url": "https://api.market/store/tidy-byte-tools/tidy-byte-tools-api"
+        }
+      ],
+      "catalog": "https://tidybytetools.github.io/tools.json"
+    }
+  }
 }
