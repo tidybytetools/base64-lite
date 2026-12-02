@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "base64-lite"
-version = "1.0.2"
+version = "1.0.3"
 description = "Encode or decode Base64 for text and local files. URL-safe and data-URI options. Local CLI and MCP server."
 readme = "README.md"
 license = "MIT"
@@ -32,8 +32,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/tidybytetools/base64-lite"
-Documentation = "https://github.com/tidybytetools/base64-lite#readme"
+Homepage = "https://tidybytetools.com/tools/base64-lite/"
+Documentation = "https://tidybytetools.com/tools/base64-lite/"
 Source = "https://github.com/tidybytetools/base64-lite"
 Issues = "https://github.com/tidybytetools/base64-lite/issues"
 Changelog = "https://github.com/tidybytetools/base64-lite/blob/main/CHANGELOG.md"

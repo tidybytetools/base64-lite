@@ -28,6 +28,7 @@ Also searched as: ES: codificar base64, decodificar base64 / PT: codificar base6
 - **[Apify (no-install cloud version)](https://apify.com/tidybytetools/base64-encode-decode?ref=readme)** — $0.001 per unique item, failed items free
 
 <!-- mcp-name: io.github.tidybytetools/base64-lite -->
+<!-- mcp-name: com.tidybytetools/base64-lite -->
 
 ## Before and after
 
