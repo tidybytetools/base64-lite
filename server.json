@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.tidybytetools/base64-lite",
   "title": "base64-lite",
-  "description": "Free Base64 encode and decode for text and files, on your computer. Hosted version on Apify.",
+  "description": "Free Base64 tool. Use it when you ask: Decode this base64 text and show me what it says.",
   "repository": {
     "url": "https://github.com/tidybytetools/base64-lite",
     "source": "github"
@@ -53,7 +53,22 @@
           "url": "https://api.market/store/tidy-byte-tools/tidy-byte-tools-api"
         }
       ],
-      "catalog": "https://tidybytetools.com/tools.json"
+      "catalog": "https://tidybytetools.com/tools.json",
+      "category": "developer-tools",
+      "keywords": [
+        "base64",
+        "base64-decode",
+        "base64-encode",
+        "data-uri",
+        "decoder",
+        "developer-tools",
+        "encoder",
+        "encoding",
+        "url-safe",
+        "utilities"
+      ],
+      "install": "claude mcp add base64-lite -- uvx base64-lite mcp",
+      "use_when": "Decode this base64 text and show me what it says."
     }
   }
 }
