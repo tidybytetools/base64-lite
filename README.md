@@ -9,6 +9,9 @@
 
 # base64-lite
 
+**Install in Claude Code:** `claude mcp add base64-lite -- uvx base64-lite mcp`  
+**Use it when you ask:** "Decode this base64 text and show me what it says."
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/base64-lite/blob/main/LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![MCP server](https://img.shields.io/badge/MCP-stdio-purple.svg)](#use-it-from-claude-desktop-or-cursor-mcp)
