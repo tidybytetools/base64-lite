@@ -30,7 +30,7 @@ Also searched as: ES: codificar base64, decodificar base64 / PT: codificar base6
 
 ## Links
 
-- **[Website](https://tidybytetools.com/tools/base64-lite/)** — product page with prices and options
+- **[Website](https://tidybytetools.com/tools/base64-lite/?utm_source=github&utm_medium=readme&utm_campaign=base64-lite)** — product page with prices and options
 - **[Apify (no-install cloud version)](https://apify.com/tidybytetools/base64-encode-decode?ref=readme)** — $0.001 per unique item, failed items free
 
 <!-- mcp-name: io.github.tidybytetools/base64-lite -->
