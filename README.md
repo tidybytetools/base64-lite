@@ -9,6 +9,11 @@
 
 # base64-lite
 
+<!-- tbt-top-cta -->
+[![Run it hosted, no install](https://img.shields.io/badge/Run%20it%20hosted-no%20install-0b7285?style=for-the-badge)](https://apify.com/tidybytetools/base64-encode-decode?ref=readme_top_button)
+
+**One-line install:** `pipx install base64-lite` (or `pip install base64-lite`). Hosted runs are pay per use on Apify. Apify's free plan includes monthly credit, enough to try it.
+
 **Install in Claude Code:** `claude mcp add base64-lite -- uvx base64-lite mcp`  
 **Use it when you ask:** "Decode this base64 text and show me what it says."
 
