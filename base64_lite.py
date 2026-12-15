@@ -17,7 +17,7 @@ import os
 import re
 import sys
 
-__version__ = "1.0.3"
+__version__ = "1.1.0"
 APIFY_URL = "https://apify.com/tidybytetools/base64-encode-decode"
 PRO_LINE = f"Need it at scale or from an AI agent? Use the Apify version: {APIFY_URL}"
 
@@ -130,15 +130,23 @@ def public_result(rec: dict) -> dict:
     return {k: v for k, v in rec.items() if not k.startswith("_")}
 
 
+MCP_HELP = 'The MCP server needs the optional "mcp" package. Install it with:  pip install "base64-lite[mcp]"'
+
+
 def run_mcp():
-    """Start the stdio MCP server (needs the mcp package, which pip installs for you)."""
+    """Start the stdio MCP server (needs the optional mcp extra)."""
     try:
         import base64_lite_mcp
     except ImportError as e:
-        print(f"error: the MCP server needs the mcp package ({e}). Run: pip install git+https://github.com/tidybytetools/base64-lite", file=sys.stderr)
+        print(f"error: {MCP_HELP}\n({e})", file=sys.stderr)
         return 1
     base64_lite_mcp.main()
     return 0
+
+
+def mcp_main():
+    """Entry point for the base64-lite-mcp command: a friendly message if the mcp extra is missing."""
+    return run_mcp()
 
 
 def main(argv=None):

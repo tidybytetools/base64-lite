@@ -14,7 +14,7 @@
 
 **One-line install:** `pipx install base64-lite` (or `pip install base64-lite`). Hosted runs are pay per use on Apify. Apify's free plan includes monthly credit, enough to try it.
 
-**Install in Claude Code:** `claude mcp add base64-lite -- uvx base64-lite mcp`  
+**Install in Claude Code:** `claude mcp add base64-lite -- uvx --from "base64-lite[mcp]" base64-lite-mcp`  
 **Use it when you ask:** "Decode this base64 text and show me what it says."
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/base64-lite/blob/main/LICENSE)
@@ -71,7 +71,7 @@ Or use pipx, which keeps it in its own space:
 pipx install base64-lite
 ```
 
-Or just download `base64_lite.py` and run it with `python3`. That one file uses only Python's standard library. (Installing with pip also adds the `mcp` package, which the MCP server needs.)
+Or just download `base64_lite.py` and run it with `python3`. That one file uses only Python's standard library. The MCP server is optional: add the extra with `pip install "base64-lite[mcp]"`.
 
 ## Use it
 
@@ -115,12 +115,12 @@ When you run it in a terminal it prints one short line about the Apify version t
 
 ## Use it from Claude Desktop or Cursor (MCP)
 
-There is a small free MCP server built in. It gives your AI app two tools. Both only read. They never write or change files, and they never use the internet. It needs [uv](https://docs.astral.sh/uv/).
+There is a small free MCP server (it needs the `mcp` extra: `pip install "base64-lite[mcp]"`, or just use the `uvx` command below). It gives your AI app two tools. Both only read. They never write or change files, and they never use the internet. It needs [uv](https://docs.astral.sh/uv/).
 
 Run it by hand to check it starts (it waits quietly for an app to talk to it):
 
 ```
-uvx base64-lite mcp
+uvx --from "base64-lite[mcp]" base64-lite-mcp
 ```
 
 Claude Desktop (`claude_desktop_config.json`) or Cursor (`~/.cursor/mcp.json`):
@@ -130,13 +130,13 @@ Claude Desktop (`claude_desktop_config.json`) or Cursor (`~/.cursor/mcp.json`):
   "mcpServers": {
     "base64-lite": {
       "command": "uvx",
-      "args": ["base64-lite", "mcp"]
+      "args": ["--from", "base64-lite[mcp]", "base64-lite-mcp"]
     }
   }
 }
 ```
 
-`uvx --from base64-lite base64-lite-mcp` starts the same server.
+`uvx --from "base64-lite[mcp]" base64-lite-mcp` starts the same server.
 
 Tools:
 
@@ -150,7 +150,7 @@ Encoded results include `base64` (and `dataUri` if you asked). Decoded results i
 - **Use when:** you need to encode text or a local file to Base64, or decode Base64 / a data URI.
 - **Don't use when:** you need to fetch a file from a URL, or the file is bigger than 5 MB in MCP. Use the Apify version for those jobs.
 - **Input:** text on stdin or a file path. Optional `--action auto|encode|decode`, `--url-safe`, `--data-uri`, `--output FILE`.
-- **MCP:** `uvx base64-lite mcp` gives two read-only tools, `convert_text` and `convert_file`.
+- **MCP:** `uvx --from "base64-lite[mcp]" base64-lite-mcp` gives two read-only tools, `convert_text` and `convert_file`.
 - **Output:** with `--json`, one object such as `{"ok": true, "action": "encode", "base64": "...", "bytesIn": 11}`. On error `ok` is false. Exit code 0 ok, 1 error.
 - Hint lines go to stderr only, and only in a terminal, so stdout is always clean. See also [`llms.txt`](https://github.com/tidybytetools/base64-lite/blob/main/llms.txt).
 

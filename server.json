@@ -8,7 +8,7 @@
     "source": "github"
   },
   "websiteUrl": "https://tidybytetools.com/tools/base64-lite/",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "icons": [
     {
       "src": "https://tidybytetools.com/assets/img/mark-512.png",
@@ -23,7 +23,7 @@
       "registryType": "pypi",
       "registryBaseUrl": "https://pypi.org",
       "identifier": "base64-lite",
-      "version": "1.0.3",
+      "version": "1.1.0",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"
@@ -33,6 +33,13 @@
           "type": "positional",
           "value": "mcp",
           "description": "Starts the MCP server instead of the command-line tool."
+        }
+      ],
+      "runtimeArguments": [
+        {
+          "type": "named",
+          "name": "--with",
+          "value": "mcp>=1.10,<2"
         }
       ]
     }
@@ -67,7 +74,7 @@
         "url-safe",
         "utilities"
       ],
-      "install": "claude mcp add base64-lite -- uvx base64-lite mcp",
+      "install": "claude mcp add base64-lite -- uvx --from \"base64-lite[mcp]\" base64-lite-mcp",
       "use_when": "Decode this base64 text and show me what it says."
     }
   }

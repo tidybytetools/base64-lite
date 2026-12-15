@@ -2,6 +2,11 @@
 
 What changed in base64-lite, newest first.
 
+## 1.1.0 - 2026-12-15
+
+- **Much smaller install.** The `mcp` package is now an optional extra: `pip install "base64-lite[mcp]"`. The basic install no longer pulls in about 30 MB of MCP code. The MCP server works the same when the extra is installed. Without it, `base64-lite-mcp` prints what to install and stops.
+- MCP app setups now start the server with `uvx --from "base64-lite[mcp]" base64-lite-mcp`. The old short command `uvx base64-lite mcp` prints the install hint instead of starting.
+
 ## 1.0.3 - 2026-12-02
 
 - Links now point to tidybytetools.com. The package is also listed in the MCP Registry as `com.tidybytetools/base64-lite`, under our own domain. No code changes.
