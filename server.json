@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.tidybytetools/base64-lite",
+  "name": "com.tidybytetools/base64-lite",
   "title": "base64-lite",
   "description": "Free Base64 tool. Use it when you ask: Decode this base64 text and show me what it says.",
   "repository": {
