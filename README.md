@@ -8,6 +8,8 @@
 </p>
 
 # base64-lite
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tidybytetools-base64-lite-ba4f5eef/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tidybytetools-base64-lite-ba4f5eef)
+
 
 <!-- tbt-top-cta -->
 [![Run it hosted, no install](https://img.shields.io/badge/Run%20it%20hosted-no%20install-0b7285?style=for-the-badge)](https://apify.com/tidybytetools/base64-encode-decode?ref=readme_top_button)
